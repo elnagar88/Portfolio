@@ -21,8 +21,8 @@ My personal portfolio website. It shows who I am, the projects I've built, my sk
 ## Getting Started
 
 ```bash
-git clone https://github.com/elnagar88/Portfolio.git
-cd Portfolio
+git clone https://github.com/elnagar88/portfolio.git
+cd portfolio
 npm install
 npm run dev
 ```
@@ -56,7 +56,7 @@ src/
 
 - **E-Commerce** — Next.js store with cart, wishlist, and checkout. [Live demo](https://e-commerce-ruddy-kappa-ns7bc6njyh.vercel.app/)
 - **Social App** — Social media app for sharing posts and interacting with others. [Live demo](https://social-app-jade-mu.vercel.app/)
-- **Portfolio** — This website. [Live](https://elnagar88.github.io/Portfolio/)
+- **Portfolio** — This website. [Live](https://elnagar88.github.io/portfolio/)
 
 ## Contact
 
