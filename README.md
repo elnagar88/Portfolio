@@ -56,7 +56,7 @@ src/
 
 - **E-Commerce** — Next.js store with cart, wishlist, and checkout. [Live demo](https://e-commerce-ruddy-kappa-ns7bc6njyh.vercel.app/)
 - **Social App** — Social media app for sharing posts and interacting with others. [Live demo](https://social-app-jade-mu.vercel.app/)
-- **Portfolio** — This website.
+- **Portfolio** — This website. [Live](https://elnagar88.github.io/Portfolio/)
 
 ## Contact
 
