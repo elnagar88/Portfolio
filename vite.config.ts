@@ -5,8 +5,9 @@ import tailwindcss from '@tailwindcss/vite'
 
 // https://vite.dev/config/
 export default defineConfig({
-  base: '/portfolio/',
-  plugins: [react(),
-            tailwindcss()
+  base: process.env.GITHUB_ACTIONS ? '/portfolio/' : '/',
+  plugins: [
+    react(),
+    tailwindcss()
   ],
 })
